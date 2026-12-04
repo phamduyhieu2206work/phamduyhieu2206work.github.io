@@ -125,7 +125,8 @@ img.cv{object-fit:cover!important}
 .line{display:grid;grid-template-columns:7em 1fr auto;gap:12px;align-items:center;padding-block:16px;border-top:1px solid #AFC6EA}
 .line:last-child{border-bottom:1px solid #AFC6EA}
 .line .lab{color:var(--blue-deep)}
-.line .v{font-size:clamp(15px,1.6vw,19px);font-weight:500;overflow-wrap:anywhere}
+.line .v{font-size:clamp(14px,1.5vw,18px);font-weight:500;min-width:0}
+#v-email{white-space:nowrap}
 .line .pill{padding:6px 14px;font-size:12px}
 
 /* footer */
@@ -144,7 +145,10 @@ img.cv{object-fit:cover!important}
   .hero-ph{order:-1;max-width:380px}
   .bar nav a.link{display:none}
   .bar .lab{font-size:10px;letter-spacing:.1em}
-  .line{grid-template-columns:5.5em 1fr auto}
+  .line{grid-template-columns:minmax(0,1fr) auto;gap:6px 12px}
+  .line .lab{grid-column:1/-1}
+  .line .v{font-size:14px}
+  #v-email{font-size:13.5px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
